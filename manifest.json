@@ -1,0 +1,21 @@
+{
+  "name": "ANAWIM",
+  "short_name": "ANAWIM",
+  "description": "Cancionero litúrgico",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#c9a84c",
+  "background_color": "#07090f",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/6369/6369798.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/6369/6369798.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
